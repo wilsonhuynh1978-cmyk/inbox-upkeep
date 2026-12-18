@@ -1,0 +1,20 @@
+{
+  "client_id": "PUT-YOUR-APP-ID-HERE",
+  "safe_senders": [
+    "amazon.com",
+    "ups.com",
+    "notifications.example-school.edu",
+    "security-noreply@linkedin.com"
+  ],
+  "junk": {
+    "rescue_safe_senders_to_inbox": true,
+    "delete_newsletters_older_than_days": 3
+  },
+  "inbox": {
+    "move_newsletters_to_folder": "Newsletters",
+    "newsletter_min_age_days": 14
+  },
+  "onedrive": {
+    "dedupe_camera_roll": true
+  }
+}

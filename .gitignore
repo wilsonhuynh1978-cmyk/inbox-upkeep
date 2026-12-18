@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+outlook/config.json
+outlook/.token_cache.bin
+outlook/logs/
